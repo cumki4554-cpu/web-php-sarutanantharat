@@ -2,7 +2,7 @@
 $name = 'นางสาวนันทรัตน์ สัตตเวช';
 $department = 'เทคโนโลยีสารสนเทศ';
 $student_id = '69319010008';
-$age = 20;
+$age = 18;
 ?>
 <!DOCTYPE html>
 <html lang="th">
